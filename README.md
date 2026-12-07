@@ -115,6 +115,11 @@ gemini skills install https://github.com/dongchenyu2025/youtube-to-xiaohongshu
 - 成片里的中文：macOS 用系统苹方，其他系统用自带的思源黑体；英文和音标用各系统自带字体。
 - 想让不同电脑出的片完全一样，运行前设环境变量 `XHS_FONTS=bundled`。
 
+## 许可证
+
+- 代码和文档：MIT 许可证，见 `LICENSE`，可以自由使用、修改、再分发。
+- 字体 `fonts/NotoSansSC-VariableFont_wght.ttf`：SIL Open Font License 1.1，见 `fonts/OFL.txt`。
+
 ## 版权说明
 
 这个 Skill 只是工具。下载和二次发布他人视频涉及的版权、授权和平台规则，由使用者自己负责。发布前请确认已获得授权或符合原作者的转载要求，并在笔记里注明出处。
@@ -126,4 +131,5 @@ SKILL.md         给 Agent 看的流程说明
 scripts/         9 个 Python 脚本（环境检查、下载、字幕、出片、封面……）
 references/      版式规范、踩坑记录、封面规则、文案模板、配置样例
 fonts/           思源黑体及其许可
+LICENSE          MIT 许可证
 ```
