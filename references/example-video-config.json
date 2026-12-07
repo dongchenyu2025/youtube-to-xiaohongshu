@@ -1,0 +1,30 @@
+{
+ "_说明": "格式样例，句子是编的。时间都是 source 里的秒数。source、output 可以写相对路径，相对的是本配置文件所在的文件夹；这里假设配置放在 <素材文件夹>/小红书/<片段名>/ 里，所以原片在上两层。",
+ "source": "../../原视频标题.mp4",
+ "start": 440.6,
+ "end": 478.0,
+ "output": "博主-Vlog-片段-咖啡馆点单-竖屏9比16.mp4",
+ "tag": "咖啡馆英语  ·  跟读练习",
+ "title": "跟着 Vlog 去咖啡馆点单",
+ "words_label": true,
+ "cues": [
+  [441.20, 444.10, "So this is the cafe I come to every weekend.", "这就是我每个周末都来的咖啡馆"],
+  [444.60, 447.30, "Let's go inside and grab a coffee.", "我们进去买杯咖啡吧"],
+  [449.00, 451.90, "Hi, can I get a small oat latte, please?", "你好，我想要一杯小杯燕麦拿铁"],
+  [452.30, 453.80, "For here or to go?", "在这儿喝还是带走？"],
+  [454.10, 455.60, "For here, please.", "在这儿喝，谢谢"],
+  [456.40, 459.70, "And could I also get one of those croissants?", "能再给我一个那种可颂吗？"],
+  [460.20, 463.00, "Sure. Do you want it warmed up?", "当然，需要帮你加热吗？"],
+  [463.40, 465.20, "Yes, that would be great.", "好的，那太好了"],
+  [466.80, 470.30, "They give you a little buzzer, and it goes off", "他们会给你一个小取餐器"],
+  [470.30, 472.60, "when your order is ready.", "餐做好的时候它就会响"],
+  [473.50, 475.90, "Okay, here we go. This looks so good.", "好，来了，看起来太棒了"]
+ ],
+ "words": [
+  [444.40, [["grab a coffee", "", "买杯咖啡；喝杯咖啡"]]],
+  [448.80, [["oat latte", "/oʊt ˈlɑːteɪ/", "n. 燕麦拿铁"]]],
+  [452.10, [["for here or to go", "", "堂食还是外带"]]],
+  [459.90, [["croissant", "/krwɑːˈsɑːnt/", "n. 可颂；牛角包"], ["warm up", "/wɔːrm ʌp/", "加热"]]],
+  [468.00, [["buzzer", "/ˈbʌzər/", "n. 取餐器；蜂鸣器"], ["go off", "/ɡoʊ ɔːf/", "（铃、闹钟）响起来"]]]
+ ]
+}

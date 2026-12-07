@@ -1,0 +1,37 @@
+{
+ "_说明": "格式样例。t / top / bottom 是 source 里的秒数；cx 是主体中心在原片画面里的横向像素（1080p 画面宽 1920）。这是 Vlog，所以每张都加了 grade: sunny；播客、访谈去掉 grade。source、out_dir 可以写相对路径，相对的是本配置文件所在的文件夹。",
+ "source": "../../原视频标题.mp4",
+ "out_dir": ".",
+ "covers": [
+  {
+   "style": "A", "name": "封面1-引号金句",
+   "t": 100, "cx": 880,
+   "grade": "sunny", "warm": 0.5, "bright": 1.12, "weight": 800,
+   "quote": ["“周末的早晨", "从一杯咖啡开始”"],
+   "tag": "点单英语直接抄", "tag_bg": [244, 74, 52],
+   "by": "全英vlog跟读"
+  },
+  {
+   "style": "E", "name": "封面2-无缝双拼",
+   "top": 100, "top_focus": [0.45, 0.3], "bottom": 62, "bottom_focus": [0.45, 0.62],
+   "grade": "sunny", "warm": 0.5, "bright": 1.15, "weight": 800,
+   "line1": "在国外点咖啡", "line2": "照着这几句说",
+   "corner": "全英vlog跟读", "corner_bg": [255, 128, 40]
+  },
+  {
+   "style": "E", "name": "封面3-无缝双拼",
+   "top": 36, "top_focus": [0.47, 0.45], "bottom": 30, "bottom_focus": [0.55, 0.45],
+   "grade": "sunny", "warm": 1.0, "bright": 1.18, "weight": 800,
+   "line1": "在国外点咖啡", "line2": "照着这几句说",
+   "corner": "全英vlog跟读", "corner_bg": [255, 128, 40]
+  },
+  {
+   "style": "G", "name": "封面4-单图标题",
+   "t": 38, "cx": 864,
+   "mode": "glow", "weight": 800,
+   "lines": ["第一次在国外点单", "我紧张到忘词"],
+   "sub": "跟着 Vlog 无痛练口语",
+   "size": 116, "step": 140
+  }
+ ]
+}
