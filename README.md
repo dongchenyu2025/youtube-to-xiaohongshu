@@ -95,12 +95,19 @@ gemini skills install https://github.com/dongchenyu2025/youtube-to-xiaohongshu
 
 ## 下载时被 YouTube 要求“确认不是机器人”怎么办
 
-这是 YouTube 对某些网络出口（代理、机房 IP）的限制，不是 Skill 坏了。脚本会停下，Agent 会按下面的顺序陪你处理，已经下好的文件不会重下：
+这是 YouTube 对某些网络出口（代理、机房 IP）的限制，不是 Skill 坏了。**默认全自动处理，不会停下来问你**：
 
-1. 把 yt-dlp 升到最新版再试；
-2. 你同意的话，让它读取浏览器里的 YouTube 登录信息（`--cookies chrome`，Windows 上建议用 Firefox）；
-3. 用浏览器扩展把 youtube.com 的 cookies 导出成 `cookies.txt` 交给它（`--cookies-file`）；
-4. 都不行：你自己用任何方式把视频下载好，把文件交给 Agent，它会按“本地视频”继续做。这时如果没有字幕文件，就需要装上面说的本地 Whisper。
+1. 先不带登录信息下载；
+2. 被拦就自动读取你电脑上浏览器里的 YouTube 登录信息（cookies）重试，依次试 Chrome、Edge、Brave、Firefox、Safari 等，哪个能过就用哪个；
+3. 还被拦就自动升级 yt-dlp，再试一轮；
+4. 仍然不行才停下，请你导出 `cookies.txt`，或者自己把视频下好交给 Agent（这时没有字幕文件的话，需要装上面说的本地 Whisper）。
+
+**⚠️ 安装并使用这个 Skill，即表示你同意它在被 YouTube 拦住时读取你浏览器里的 YouTube 登录信息、自动升级 yt-dlp。** 登录信息只交给你电脑上的 yt-dlp，用来访问 YouTube，不会保存，也不会发给别处。
+
+- 想先保证浏览器是登录状态：在常用浏览器里打开 youtube.com 登录一次即可。
+- macOS 第一次读 Chrome、Edge 等浏览器时，系统会弹出钥匙串窗口，点一次“始终允许”，以后就不会再弹。
+- 不想让它读浏览器：设环境变量 `XHS_BROWSER_COOKIES=off`，或者跟 Agent 说一句“不要读我的浏览器登录信息”。
+- 只想让它读某一个浏览器：`XHS_BROWSER_COOKIES=firefox`。
 
 ## 字体
 
